@@ -45,6 +45,7 @@ A $120 purchase earns:
 
 ## Project Structure
 
+```text
 src/
   api/
     rewardsApi.js          # Fake async API + transaction dataset
@@ -59,7 +60,7 @@ public/
   favicon.svg              # App icon
 index.html
 
----
+
 
 ## How It Works
 
