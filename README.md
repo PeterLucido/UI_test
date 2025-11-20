@@ -60,7 +60,7 @@ public/
   favicon.svg              # App icon
 index.html
 
-
+```
 
 ## How It Works
 
